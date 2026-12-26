@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.nova.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "LightmapMixin",
+    "MouseMixin",
+    "ParticleManagerMixin",
+    "SimpleOptionMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
